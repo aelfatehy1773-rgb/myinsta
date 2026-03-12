@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>My instgram Login</title>
+<style>
+body{
+font-family: Arial;
+background:#fafafa;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+.login-box{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+text-align:center;
+}
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+button{
+width:100%;
+padding:10px;
+background:#0095f6;
+border:none;
+color:white;
+font-weight:bold;
+border-radius:5px;
+cursor:pointer;
+}
+button:hover{
+background:#0077cc;
+}
+</style>
+</head>
+<body>
+
+<div class="login-box">
+<h2>my instgram Login</h2>
+<input type="text" placeholder="Username" id="username">
+<input type="password" placeholder="Password" id="password">
+<button onclick="login()">Login</button>
+</div>
+
+<script>
+function login(){
+  // **تعليمياً فقط**
+  const user = document.getElementById('username').value;
+  if(user) {
+    alert('Login successful! Redirecting to Feed...');
+    window.location.href='feed.html';
+  } else {
+    alert('Please enter username');
+  }
+}
+</script>
+
+</body>
+</html>
